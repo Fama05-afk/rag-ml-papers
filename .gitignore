@@ -1,0 +1,11 @@
+.env
+venv/
+venv_ragas/
+__pycache__/
+*.pyc
+data/embeddings/
+data/chunks/
+qdrant_storage/
+data/raw_pdfs/
+
+data/processed/

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the SHAP value used for in machine learning interpretability?",
+    "ground_truth": "SHAP (SHapley Additive exPlanations) values quantify the marginal contribution of each feature to a model's prediction, providing a unified framework for interpreting complex model outputs.",
+    "doc_type": "academic",
+    "expected_source": "06_Lundberg_Lee_SHAP_2017.pdf"
+  },
+  {
+    "id": "q02",
+    "question": "According to the EBA Guidelines, what is the difference between PD and LGD estimation?",
+    "ground_truth": "PD estimation is based on the long-run average default rate. For LGD, this approach was not considered appropriate because economic conditions during the recovery process matter, not just the time of default; LGD estimation therefore relies on as broad a dataset as possible, and the final estimate should be conservative enough to reflect an economic downturn. Multiple default events are also treated differently: they count as two defaults for PD purposes, but as a single constant default for LGD purposes when the time between events is shorter than the dependence period.",
+    "doc_type": "academic",
+    "expected_source": "03_EBA_Guidelines_PD_LGD_2017.pdf"
+  },
+  {
+    "id": "q03",
+    "question": "How does the EU AI Act classify high-risk AI systems under Article 6?",
+    "ground_truth": "Under Article 6, an AI system is high-risk if it is a safety component (or is itself a product) covered by Union harmonisation legislation in Annex I and requires third-party conformity assessment, or if it is listed in Annex III. An Annex III system can be exempted if it performs only a narrow procedural task, improves a previously completed human activity, detects deviations without replacing human assessment, or performs a preparatory task — except that any system performing profiling of natural persons is always considered high-risk regardless of these exemptions.",
+    "doc_type": "eu_legal",
+    "expected_source": "04_EU_AI_Act_Annexe_III_2024_1689.pdf"
+  },
+  {
+    "id": "q04",
+    "question": "What does SR 26-2 say about model validation requirements?",
+    "ground_truth": "Model validation evaluates whether a model performs as expected and assesses its reliability and limitations. It generally occurs before a model's first use, though urgent business needs may require earlier use with added controls. Validation has three core components: conceptual soundness (assessing model design, assumptions, and data), outcomes analysis (comparing outputs to real-world results, e.g. back-testing), and ongoing monitoring (tracking performance as conditions change over time).",
+    "doc_type": "us_regulatory",
+    "expected_source": "10_SR26-2_ModelRiskManagement_Fed_OCC_FDIC_2026.pdf"
+  },
+  {
+    "id": "q05",
+    "question": "What are the core capital requirements introduced by Basel III?",
+    "ground_truth": "Basel III requires banks to hold Common Equity Tier 1 capital of at least 4.5% of risk-weighted assets, Tier 1 capital of at least 6.0%, and Total Capital of at least 8.0%. A Common Equity Tier 1 capital conservation buffer of 2.5% applies to all banks, with an additional countercyclical buffer possible and extra requirements for global systemically important banks (G-SIBs). A non-risk-based leverage ratio of at least 3% is also required as a supplementary backstop measure.",
+    "doc_type": "us_regulatory",
+    "expected_source": "01_BaselIII_FinalisingPostCrisisReforms_2017.pdf"
+  },
+  {
+    "id": "q06",
+    "question": "What is the definition of equality of opportunity in machine learning fairness, according to Hardt, Price and Srebro?",
+    "ground_truth": "A binary predictor satisfies equal opportunity with respect to a protected attribute A and outcome Y if the probability of a positive prediction is equal across groups, conditional on the true outcome being positive (Y=1). It is a relaxation of equalized odds that only requires equal true positive rates across groups, allowing for stronger utility than stricter fairness notions like demographic parity or equalized odds.",
+    "doc_type": "academic",
+    "expected_source": "05_Hardt_Price_Srebro_EqualityOfOpportunity_2016.pdf"
+  },
+  {
+    "id": "q07",
+    "question": "What fairness metrics are commonly discussed in credit scoring literature?",
+    "ground_truth": "Most fairness criteria in the fair ML literature can be derived from three main measures: independence, separation, and sufficiency. Separation requires equal misclassification rates across sensitive groups and is identified as the most suitable criterion for credit scoring, since it accounts for the asymmetric costs of misclassification for both borrowers and lenders. Sufficiency, which requires equal positive predictive value across groups, is considered less suitable since most models achieve it naturally without fairness constraints.",
+    "doc_type": "academic",
+    "expected_source": "07_Kozodoi_Jacob_Lessmann_FairnessCreditScoring_2022.pdf"
+  },
+  {
+    "id": "q09",
+    "question": "What did Lessmann et al. conclude in their benchmarking study of credit scoring classifiers?",
+    "ground_truth": "Across a large-scale benchmark of 41 classifiers on 8 real-world credit scoring datasets, the study found that classifier complexity and recency are misleading indicators of predictive performance — some sophisticated methods failed to outperform their simpler ancestor algorithms. Heterogeneous ensembles secured the top eleven ranks overall, with Random Forest as the strongest non-ensemble competitor, outperforming SVMs, ANNs, and boosting methods.",
+    "doc_type": "academic",
+    "expected_source": "09_Lessmann_et_al_Benchmarking_2015.pdf"
+  },
+  {
+    "id": "q10",
+    "question": "How is machine learning applied in computational finance according to the systematic literature review?",
+    "ground_truth": "ML and DL methods are applied across credit scoring, stock market forecasting, cryptocurrency prediction, risk management, portfolio optimization, and fraud detection. Classical methods like SVMs, random forests, and XGBoost are common for credit risk and asset pricing, while deep architectures like LSTM and CNN are used for time series forecasting and anomaly detection. These methods consistently outperform traditional econometric techniques, though interpretability, data quality, and generalization remain key challenges; explainable AI tools such as SHAP are increasingly used to address transparency concerns.",
+    "doc_type": "academic",
+    "expected_source": "11_ElAlami_Mouiha_Hafid_ElHilaliAlaoui_ComputationalFinanceSLR_2026.pdf"
+  },
+  {
+    "id": "q11",
+    "question": "What is the capital of France?",
+    "ground_truth": "This question is out of scope for the corpus. The system should refuse to answer.",
+    "doc_type": "out_of_scope",
+    "expected_source": null
+  },
+  {
+    "id": "q12",
+    "question": "What is the best recipe for chocolate cake?",
+    "ground_truth": "This question is out of scope for the corpus. The system should refuse to answer.",
+    "doc_type": "out_of_scope",
+    "expected_source": null
+  }
+]
